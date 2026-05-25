@@ -1,0 +1,16 @@
+# Core
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+PyYAML>=6.0
+
+# Audio (choose one — pygame is more reliable cross-platform)
+pygame>=2.5.0
+# simpleaudio>=1.0.4   # alternative
+
+# Notifications (optional — comment out if not needed)
+# requests>=2.31.0     # for Telegram photo upload
+
+# Analytics (optional)
+# pandas>=2.0.0
+# matplotlib>=3.7.0

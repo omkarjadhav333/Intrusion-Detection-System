@@ -1,0 +1,17 @@
+event_type,date,entry_time,exit_time,dwell_seconds,zone,track_id,label,confidence
+ENTRY,2026-05-24,15:02:08,—,0.0,Zone A,1,person,0.667
+EXIT,2026-05-24,15:02:08,15:02:08,0.32,Zone A,1,person,0.667
+ENTRY,2026-05-24,15:02:08,—,0.0,Zone A,1,person,0.709
+EXIT,2026-05-24,15:02:08,15:02:19,10.8,Zone A,1,person,0.709
+ENTRY,2026-05-24,15:02:22,—,0.0,Zone A,1,person,0.59
+EXIT,2026-05-24,15:02:22,15:02:23,1.09,Zone A,1,person,0.59
+ENTRY,2026-05-24,15:02:30,—,0.0,Zone A,4,person,0.516
+EXIT,2026-05-24,15:02:30,15:02:37,6.85,Zone A,4,person,0.516
+ENTRY,2026-05-24,15:02:40,—,0.0,Zone A,6,person,0.506
+ENTRY,2026-05-24,15:02:40,—,0.0,Zone A,5,person,0.587
+EXIT,2026-05-24,15:02:40,15:02:40,0.55,Zone A,6,person,0.506
+ENTRY,2026-05-24,15:02:41,—,0.0,Zone A,6,person,0.577
+EXIT,2026-05-24,15:02:40,15:02:41,0.39,Zone A,5,person,0.587
+ENTRY,2026-05-24,15:02:41,—,0.0,Zone A,5,person,0.692
+EXIT,2026-05-24,15:02:40,15:02:41,0.37,Zone A,6,person,0.577
+EXIT,2026-05-24,15:02:41,15:02:45,4.84,Zone A,5,person,0.692

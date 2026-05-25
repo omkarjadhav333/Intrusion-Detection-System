@@ -1,0 +1,559 @@
+2026-05-22 14:03:05  INFO      main  === Intrusion Detection System starting ===
+2026-05-22 14:03:19  INFO      main  Camera opened: 0
+2026-05-22 14:03:19  INFO      core.detector  Loading YOLO model: yolov8n.pt (device=cpu)
+2026-05-22 14:03:22  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-22 14:03:22  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-22 14:03:22  WARNING   alerts.alert_system  Audio unavailable (No module named 'pygame'). Alerts will be silent.
+2026-05-22 14:03:22  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-22 14:03:22  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-22 14:03:22  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-22 14:04:15  INFO      main  Quit requested by user.
+2026-05-22 14:04:25  INFO      main  === Intrusion Detection System starting ===
+2026-05-22 14:04:39  INFO      main  Camera opened: 0
+2026-05-22 14:04:39  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-22 14:04:39  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-22 14:04:39  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-22 14:04:39  WARNING   alerts.alert_system  Audio unavailable (No module named 'pygame'). Alerts will be silent.
+2026-05-22 14:04:39  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-22 14:04:39  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-22 14:04:39  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-22 14:05:10  INFO      core.zone_manager  Zone 'Zone A' locked with 5 points.
+2026-05-22 14:05:27  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:05:27.943  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:05:27  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_140527_955.jpg
+2026-05-22 14:05:27  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #2
+2026-05-22 14:05:31  INFO      main  Zone clear — intrusion state reset.
+2026-05-22 14:05:34  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:05:34.173  track#1  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:05:34  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_140534_183.jpg
+2026-05-22 14:05:34  INFO      alerts.alert_system  Alert triggered: Intrusion #2: person #1
+2026-05-22 14:05:37  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:05:37.557  track#6  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:05:39  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_140539_185.jpg
+2026-05-22 14:05:39  INFO      alerts.alert_system  Alert triggered: Intrusion #3: person #6
+2026-05-22 14:05:42  INFO      main  Zone clear — intrusion state reset.
+2026-05-22 14:05:43  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:05:43.487  track#8  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:05:46  INFO      main  Zone clear — intrusion state reset.
+2026-05-22 14:05:50  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:05:50.024  track#9  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:05:50  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_140550_035.jpg
+2026-05-22 14:05:50  INFO      alerts.alert_system  Alert triggered: Intrusion #5: person #9
+2026-05-22 14:05:50  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:05:50.352  track#3  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:05:55  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_140555_064.jpg
+2026-05-22 14:05:55  INFO      alerts.alert_system  Alert triggered: Intrusion #6: person #3
+2026-05-22 14:06:00  INFO      main  Zone clear — intrusion state reset.
+2026-05-22 14:06:12  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:06:11.979  track#11  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:06:12  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_140612_003.jpg
+2026-05-22 14:06:12  INFO      alerts.alert_system  Alert triggered: Intrusion #7: person #11
+2026-05-22 14:06:16  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:06:16.917  track#12  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:06:17  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_140617_004.jpg
+2026-05-22 14:06:17  INFO      alerts.alert_system  Alert triggered: Intrusion #8: person #12
+2026-05-22 14:06:21  INFO      main  Zone clear — intrusion state reset.
+2026-05-22 14:06:24  INFO      main  Quit requested by user.
+2026-05-22 14:08:53  INFO      main  === Intrusion Detection System starting ===
+2026-05-22 14:09:08  INFO      main  Camera opened: 0
+2026-05-22 14:09:08  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-22 14:09:08  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-22 14:09:08  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-22 14:09:08  WARNING   alerts.alert_system  Audio unavailable (No module named 'pygame'). Alerts will be silent.
+2026-05-22 14:09:08  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-22 14:09:08  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-22 14:09:08  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-22 14:09:59  INFO      core.zone_manager  Zone 'Zone A' locked with 13 points.
+2026-05-22 14:10:20  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:10:20.186  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:10:20  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_141020_198.jpg
+2026-05-22 14:10:20  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #2
+2026-05-22 14:10:23  INFO      main  Zone clear — intrusion state reset.
+2026-05-22 14:10:42  INFO      utils.event_logger  [ENTRY] 2026-05-22 14:10:42.216  track#1  person  zone=Zone A  dwell=0.0s
+2026-05-22 14:10:42  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_141042_228.jpg
+2026-05-22 14:10:42  INFO      alerts.alert_system  Alert triggered: Intrusion #2: person #1
+2026-05-22 14:10:47  INFO      alerts.alert_system  Snapshot saved: intrusion_20260522_141047_237.jpg
+2026-05-22 14:10:47  INFO      alerts.alert_system  Alert triggered: Intrusion #2: person #1
+2026-05-22 14:10:48  INFO      main  Quit requested by user.
+2026-05-24 13:30:18  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 13:30:39  INFO      main  Camera opened: 0
+2026-05-24 13:30:39  INFO      core.detector  Loading YOLO model: c:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 13:30:39  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 13:30:39  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 13:30:39  WARNING   alerts.alert_system  Audio unavailable (No module named 'pygame'). Alerts will be silent.
+2026-05-24 13:30:39  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 13:30:39  INFO      utils.event_logger  CSV log: c:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 13:30:39  INFO      utils.event_logger  SQLite DB: c:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 13:31:44  INFO      core.zone_manager  Zone 'Zone A' locked with 18 points.
+2026-05-24 13:32:04  INFO      utils.event_logger  [ENTRY] 2026-05-24 13:32:04.030  track#1  person  zone=Zone A  dwell=0.0s
+2026-05-24 13:32:04  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_133204_043.jpg
+2026-05-24 13:32:04  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1
+2026-05-24 13:32:09  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_133209_098.jpg
+2026-05-24 13:32:09  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1
+2026-05-24 13:32:14  INFO      main  Quit requested by user.
+2026-05-24 13:39:17  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 13:39:39  INFO      main  Camera opened: 0
+2026-05-24 13:39:39  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 13:39:40  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 13:39:40  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 13:39:42  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 13:39:42  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 13:39:42  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 13:39:42  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 13:41:24  INFO      core.zone_manager  Zone 'Zone A' locked with 5 points.
+2026-05-24 13:41:30  INFO      utils.event_logger  [ENTRY] 2026-05-24 13:41:30.713  track#1  person  zone=Zone A  dwell=0.0s
+2026-05-24 13:41:30  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_134130_726.jpg
+2026-05-24 13:41:30  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1
+2026-05-24 13:41:35  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_134135_785.jpg
+2026-05-24 13:41:35  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1
+2026-05-24 13:41:40  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:40.713  track#1  person  zone=Zone A  dwell=10.0s
+2026-05-24 13:41:40  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:40.820  track#1  person  zone=Zone A  dwell=10.1s
+2026-05-24 13:41:40  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_134140_831.jpg
+2026-05-24 13:41:40  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1
+2026-05-24 13:41:40  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:40.923  track#1  person  zone=Zone A  dwell=10.2s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.017  track#1  person  zone=Zone A  dwell=10.3s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.110  track#1  person  zone=Zone A  dwell=10.4s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.205  track#1  person  zone=Zone A  dwell=10.5s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.306  track#1  person  zone=Zone A  dwell=10.6s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.398  track#1  person  zone=Zone A  dwell=10.7s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.494  track#1  person  zone=Zone A  dwell=10.8s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.585  track#1  person  zone=Zone A  dwell=10.9s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.683  track#1  person  zone=Zone A  dwell=11.0s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.782  track#1  person  zone=Zone A  dwell=11.1s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.877  track#1  person  zone=Zone A  dwell=11.2s
+2026-05-24 13:41:41  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:41.972  track#1  person  zone=Zone A  dwell=11.3s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.066  track#1  person  zone=Zone A  dwell=11.4s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.161  track#1  person  zone=Zone A  dwell=11.5s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.252  track#1  person  zone=Zone A  dwell=11.5s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.356  track#1  person  zone=Zone A  dwell=11.7s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.448  track#1  person  zone=Zone A  dwell=11.7s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.544  track#1  person  zone=Zone A  dwell=11.8s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.636  track#1  person  zone=Zone A  dwell=11.9s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.730  track#1  person  zone=Zone A  dwell=12.0s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.830  track#1  person  zone=Zone A  dwell=12.1s
+2026-05-24 13:41:42  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:42.922  track#1  person  zone=Zone A  dwell=12.2s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.014  track#1  person  zone=Zone A  dwell=12.3s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.105  track#1  person  zone=Zone A  dwell=12.4s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.197  track#1  person  zone=Zone A  dwell=12.5s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.290  track#1  person  zone=Zone A  dwell=12.6s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.385  track#1  person  zone=Zone A  dwell=12.7s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.476  track#1  person  zone=Zone A  dwell=12.8s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.565  track#1  person  zone=Zone A  dwell=12.9s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.662  track#1  person  zone=Zone A  dwell=13.0s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.754  track#1  person  zone=Zone A  dwell=13.0s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.854  track#1  person  zone=Zone A  dwell=13.1s
+2026-05-24 13:41:43  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:43.940  track#1  person  zone=Zone A  dwell=13.2s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.031  track#1  person  zone=Zone A  dwell=13.3s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.121  track#1  person  zone=Zone A  dwell=13.4s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.215  track#1  person  zone=Zone A  dwell=13.5s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.312  track#1  person  zone=Zone A  dwell=13.6s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.405  track#1  person  zone=Zone A  dwell=13.7s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.495  track#1  person  zone=Zone A  dwell=13.8s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.589  track#1  person  zone=Zone A  dwell=13.9s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.682  track#1  person  zone=Zone A  dwell=14.0s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.781  track#1  person  zone=Zone A  dwell=14.1s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.879  track#1  person  zone=Zone A  dwell=14.2s
+2026-05-24 13:41:44  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:44.976  track#1  person  zone=Zone A  dwell=14.3s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.071  track#1  person  zone=Zone A  dwell=14.4s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.160  track#1  person  zone=Zone A  dwell=14.5s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.252  track#1  person  zone=Zone A  dwell=14.5s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.350  track#1  person  zone=Zone A  dwell=14.6s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.443  track#1  person  zone=Zone A  dwell=14.7s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.533  track#1  person  zone=Zone A  dwell=14.8s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.625  track#1  person  zone=Zone A  dwell=14.9s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.721  track#1  person  zone=Zone A  dwell=15.0s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.816  track#1  person  zone=Zone A  dwell=15.1s
+2026-05-24 13:41:45  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:45.912  track#1  person  zone=Zone A  dwell=15.2s
+2026-05-24 13:41:45  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_134145_923.jpg
+2026-05-24 13:41:45  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.018  track#1  person  zone=Zone A  dwell=15.3s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.108  track#1  person  zone=Zone A  dwell=15.4s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.206  track#1  person  zone=Zone A  dwell=15.5s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.300  track#1  person  zone=Zone A  dwell=15.6s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.399  track#1  person  zone=Zone A  dwell=15.7s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.489  track#1  person  zone=Zone A  dwell=15.8s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.579  track#1  person  zone=Zone A  dwell=15.9s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.674  track#1  person  zone=Zone A  dwell=16.0s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.765  track#1  person  zone=Zone A  dwell=16.1s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.859  track#1  person  zone=Zone A  dwell=16.2s
+2026-05-24 13:41:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:46.954  track#1  person  zone=Zone A  dwell=16.2s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.044  track#1  person  zone=Zone A  dwell=16.3s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.141  track#1  person  zone=Zone A  dwell=16.4s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.235  track#1  person  zone=Zone A  dwell=16.5s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.330  track#1  person  zone=Zone A  dwell=16.6s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.426  track#1  person  zone=Zone A  dwell=16.7s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.515  track#1  person  zone=Zone A  dwell=16.8s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.608  track#1  person  zone=Zone A  dwell=16.9s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.699  track#1  person  zone=Zone A  dwell=17.0s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.793  track#1  person  zone=Zone A  dwell=17.1s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.895  track#1  person  zone=Zone A  dwell=17.2s
+2026-05-24 13:41:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:47.986  track#1  person  zone=Zone A  dwell=17.3s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.082  track#1  person  zone=Zone A  dwell=17.4s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.177  track#1  person  zone=Zone A  dwell=17.5s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.280  track#1  person  zone=Zone A  dwell=17.6s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.376  track#1  person  zone=Zone A  dwell=17.7s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.462  track#1  person  zone=Zone A  dwell=17.8s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.555  track#1  person  zone=Zone A  dwell=17.8s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.648  track#1  person  zone=Zone A  dwell=17.9s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.735  track#1  person  zone=Zone A  dwell=18.0s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.832  track#1  person  zone=Zone A  dwell=18.1s
+2026-05-24 13:41:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:48.925  track#1  person  zone=Zone A  dwell=18.2s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.018  track#1  person  zone=Zone A  dwell=18.3s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.109  track#1  person  zone=Zone A  dwell=18.4s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.202  track#1  person  zone=Zone A  dwell=18.5s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.298  track#1  person  zone=Zone A  dwell=18.6s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.396  track#1  person  zone=Zone A  dwell=18.7s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.488  track#1  person  zone=Zone A  dwell=18.8s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.581  track#1  person  zone=Zone A  dwell=18.9s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.677  track#1  person  zone=Zone A  dwell=19.0s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.770  track#1  person  zone=Zone A  dwell=19.1s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.865  track#1  person  zone=Zone A  dwell=19.2s
+2026-05-24 13:41:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:49.956  track#1  person  zone=Zone A  dwell=19.2s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.049  track#1  person  zone=Zone A  dwell=19.3s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.148  track#1  person  zone=Zone A  dwell=19.4s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.245  track#1  person  zone=Zone A  dwell=19.5s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.338  track#1  person  zone=Zone A  dwell=19.6s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.434  track#1  person  zone=Zone A  dwell=19.7s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.528  track#1  person  zone=Zone A  dwell=19.8s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.620  track#1  person  zone=Zone A  dwell=19.9s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.715  track#1  person  zone=Zone A  dwell=20.0s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.808  track#1  person  zone=Zone A  dwell=20.1s
+2026-05-24 13:41:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 13:41:50.908  track#1  person  zone=Zone A  dwell=20.2s
+2026-05-24 13:41:51  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_134151_082.jpg
+2026-05-24 13:41:51  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1
+2026-05-24 13:41:56  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_134156_111.jpg
+2026-05-24 13:41:56  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1
+2026-05-24 13:42:00  INFO      main  Quit requested by user.
+2026-05-24 13:53:03  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 13:53:24  INFO      main  Camera opened: 0
+2026-05-24 13:53:24  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 13:53:25  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 13:53:25  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 13:53:26  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 13:53:26  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 13:53:26  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 13:53:26  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 13:54:18  INFO      main  Quit requested by user.
+2026-05-24 14:10:50  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 14:11:12  INFO      main  Camera opened: 0
+2026-05-24 14:11:12  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 14:11:13  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 14:11:13  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 14:11:14  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 14:11:14  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 14:11:14  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 14:11:14  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 14:11:43  INFO      core.zone_manager  Zone 'Zone A' locked with 13 points.
+2026-05-24 14:12:00  INFO      core.zone_manager  Zone 'Zone B' locked with 5 points.
+2026-05-24 14:12:00  INFO      core.zone_manager  All zones defined. Detection active.
+2026-05-24 14:12:10  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:12:10.005  track#1  person  zone=Zone B  dwell=0.0s
+2026-05-24 14:12:10  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_141210_032.jpg
+2026-05-24 14:12:10  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1
+2026-05-24 14:12:16  INFO      main  Zone clear — intrusion state reset.
+2026-05-24 14:12:19  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:12:19.763  track#1  person  zone=Zone B  dwell=0.0s
+2026-05-24 14:12:19  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_141219_786.jpg
+2026-05-24 14:12:19  INFO      alerts.alert_system  Alert triggered: Intrusion #2: person #1
+2026-05-24 14:12:25  INFO      main  Zone clear — intrusion state reset.
+2026-05-24 14:12:31  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:12:31.237  track#3  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:12:31  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_141231_265.jpg
+2026-05-24 14:12:31  INFO      alerts.alert_system  Alert triggered: Intrusion #3: person #3
+2026-05-24 14:12:36  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_141236_361.jpg
+2026-05-24 14:12:36  INFO      alerts.alert_system  Alert triggered: Intrusion #3: person #3
+2026-05-24 14:12:42  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_141242_180.jpg
+2026-05-24 14:12:42  INFO      alerts.alert_system  Alert triggered: Intrusion #3: person #3
+2026-05-24 14:12:49  INFO      main  Zone clear — intrusion state reset.
+2026-05-24 14:12:54  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:12:54.536  track#3  person  zone=Zone B  dwell=0.0s
+2026-05-24 14:12:54  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_141254_560.jpg
+2026-05-24 14:12:54  INFO      alerts.alert_system  Alert triggered: Intrusion #4: person #3
+2026-05-24 14:13:00  INFO      main  Zone clear — intrusion state reset.
+2026-05-24 14:13:03  INFO      main  Quit requested by user.
+2026-05-24 14:14:43  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 14:15:03  INFO      main  Camera opened: 0
+2026-05-24 14:15:03  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 14:15:03  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 14:15:03  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 14:15:05  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 14:15:05  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 14:15:05  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 14:15:05  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 14:15:37  INFO      core.zone_manager  Zone 'Zone A' locked with 6 points.
+2026-05-24 14:15:57  INFO      core.zone_manager  Zone 'Zone B' locked with 5 points.
+2026-05-24 14:15:57  INFO      core.zone_manager  All zones defined. Detection active.
+2026-05-24 14:16:28  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:16:28.885  track#5  person  zone=Zone B  dwell=0.0s
+2026-05-24 14:16:28  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_141628_910.jpg
+2026-05-24 14:16:28  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #5
+2026-05-24 14:16:34  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_141634_956.jpg
+2026-05-24 14:16:34  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #5
+2026-05-24 14:16:41  INFO      main  Zone clear — intrusion state reset.
+2026-05-24 14:17:49  INFO      main  Quit requested by user.
+2026-05-24 14:28:07  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 14:28:28  INFO      main  Camera opened: 0
+2026-05-24 14:28:28  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 14:28:28  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 14:28:28  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 14:28:29  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 14:28:29  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 14:36:00  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 14:36:20  INFO      main  Camera opened: 0
+2026-05-24 14:36:20  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 14:36:20  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 14:36:20  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 14:36:22  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 14:36:22  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 14:36:22  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 14:36:22  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 14:36:47  INFO      core.zone_manager  Zone 'Zone A' locked with 5 points.
+2026-05-24 14:38:27  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 14:38:46  INFO      main  Camera opened: 0
+2026-05-24 14:38:46  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 14:38:47  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 14:38:47  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 14:38:48  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 14:38:48  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 14:38:48  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 14:38:48  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 14:39:22  INFO      core.zone_manager  Zone 'Zone A' locked with 5 points.
+2026-05-24 14:39:36  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:39:36.184  track#4  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:39:36  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_143936_195.jpg
+2026-05-24 14:39:36  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #4
+2026-05-24 14:39:41  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_143941_246.jpg
+2026-05-24 14:39:41  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #4
+2026-05-24 14:39:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:46.254  track#4  person  zone=Zone A  dwell=10.1s
+2026-05-24 14:39:46  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_143946_279.jpg
+2026-05-24 14:39:46  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #4
+2026-05-24 14:39:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:46.400  track#4  person  zone=Zone A  dwell=10.2s
+2026-05-24 14:39:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:46.529  track#4  person  zone=Zone A  dwell=10.3s
+2026-05-24 14:39:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:46.650  track#4  person  zone=Zone A  dwell=10.5s
+2026-05-24 14:39:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:46.783  track#4  person  zone=Zone A  dwell=10.6s
+2026-05-24 14:39:46  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:46.912  track#4  person  zone=Zone A  dwell=10.7s
+2026-05-24 14:39:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:47.031  track#4  person  zone=Zone A  dwell=10.8s
+2026-05-24 14:39:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:47.150  track#4  person  zone=Zone A  dwell=11.0s
+2026-05-24 14:39:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:47.269  track#4  person  zone=Zone A  dwell=11.1s
+2026-05-24 14:39:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:47.412  track#4  person  zone=Zone A  dwell=11.2s
+2026-05-24 14:39:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:47.527  track#4  person  zone=Zone A  dwell=11.3s
+2026-05-24 14:39:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:47.659  track#4  person  zone=Zone A  dwell=11.5s
+2026-05-24 14:39:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:47.777  track#4  person  zone=Zone A  dwell=11.6s
+2026-05-24 14:39:47  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:47.906  track#4  person  zone=Zone A  dwell=11.7s
+2026-05-24 14:39:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:48.044  track#4  person  zone=Zone A  dwell=11.9s
+2026-05-24 14:39:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:48.168  track#4  person  zone=Zone A  dwell=12.0s
+2026-05-24 14:39:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:48.302  track#4  person  zone=Zone A  dwell=12.1s
+2026-05-24 14:39:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:48.424  track#4  person  zone=Zone A  dwell=12.2s
+2026-05-24 14:39:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:48.552  track#4  person  zone=Zone A  dwell=12.4s
+2026-05-24 14:39:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:48.676  track#4  person  zone=Zone A  dwell=12.5s
+2026-05-24 14:39:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:48.813  track#4  person  zone=Zone A  dwell=12.6s
+2026-05-24 14:39:48  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:48.941  track#4  person  zone=Zone A  dwell=12.8s
+2026-05-24 14:39:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:49.075  track#4  person  zone=Zone A  dwell=12.9s
+2026-05-24 14:39:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:49.212  track#4  person  zone=Zone A  dwell=13.0s
+2026-05-24 14:39:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:49.332  track#4  person  zone=Zone A  dwell=13.1s
+2026-05-24 14:39:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:49.477  track#4  person  zone=Zone A  dwell=13.3s
+2026-05-24 14:39:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:49.607  track#4  person  zone=Zone A  dwell=13.4s
+2026-05-24 14:39:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:49.733  track#4  person  zone=Zone A  dwell=13.5s
+2026-05-24 14:39:49  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:49.867  track#4  person  zone=Zone A  dwell=13.7s
+2026-05-24 14:39:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:50.007  track#4  person  zone=Zone A  dwell=13.8s
+2026-05-24 14:39:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:50.138  track#4  person  zone=Zone A  dwell=14.0s
+2026-05-24 14:39:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:50.263  track#4  person  zone=Zone A  dwell=14.1s
+2026-05-24 14:39:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:50.401  track#4  person  zone=Zone A  dwell=14.2s
+2026-05-24 14:39:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:50.527  track#4  person  zone=Zone A  dwell=14.3s
+2026-05-24 14:39:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:50.649  track#4  person  zone=Zone A  dwell=14.5s
+2026-05-24 14:39:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:50.788  track#4  person  zone=Zone A  dwell=14.6s
+2026-05-24 14:39:50  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:50.931  track#4  person  zone=Zone A  dwell=14.7s
+2026-05-24 14:39:51  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:51.062  track#4  person  zone=Zone A  dwell=14.9s
+2026-05-24 14:39:51  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:51.181  track#4  person  zone=Zone A  dwell=15.0s
+2026-05-24 14:39:51  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:51.301  track#4  person  zone=Zone A  dwell=15.1s
+2026-05-24 14:39:51  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_143951_328.jpg
+2026-05-24 14:39:51  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #4
+2026-05-24 14:39:51  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:51.450  track#4  person  zone=Zone A  dwell=15.3s
+2026-05-24 14:39:51  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:51.573  track#4  person  zone=Zone A  dwell=15.4s
+2026-05-24 14:39:51  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:51.696  track#4  person  zone=Zone A  dwell=15.5s
+2026-05-24 14:39:51  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:51.819  track#4  person  zone=Zone A  dwell=15.6s
+2026-05-24 14:39:51  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:51.961  track#4  person  zone=Zone A  dwell=15.8s
+2026-05-24 14:39:52  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:52.094  track#4  person  zone=Zone A  dwell=15.9s
+2026-05-24 14:39:52  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:52.224  track#4  person  zone=Zone A  dwell=16.0s
+2026-05-24 14:39:52  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:52.343  track#4  person  zone=Zone A  dwell=16.2s
+2026-05-24 14:39:52  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:52.480  track#4  person  zone=Zone A  dwell=16.3s
+2026-05-24 14:39:52  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:52.613  track#4  person  zone=Zone A  dwell=16.4s
+2026-05-24 14:39:52  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:52.754  track#4  person  zone=Zone A  dwell=16.6s
+2026-05-24 14:39:52  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:52.893  track#4  person  zone=Zone A  dwell=16.7s
+2026-05-24 14:39:53  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:53.025  track#4  person  zone=Zone A  dwell=16.8s
+2026-05-24 14:39:53  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:53.166  track#4  person  zone=Zone A  dwell=17.0s
+2026-05-24 14:39:53  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:53.287  track#4  person  zone=Zone A  dwell=17.1s
+2026-05-24 14:39:53  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:53.424  track#4  person  zone=Zone A  dwell=17.2s
+2026-05-24 14:39:53  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:53.572  track#4  person  zone=Zone A  dwell=17.4s
+2026-05-24 14:39:53  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:53.710  track#4  person  zone=Zone A  dwell=17.5s
+2026-05-24 14:39:53  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:53.847  track#4  person  zone=Zone A  dwell=17.7s
+2026-05-24 14:39:54  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:53.974  track#4  person  zone=Zone A  dwell=17.8s
+2026-05-24 14:39:54  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:54.120  track#4  person  zone=Zone A  dwell=17.9s
+2026-05-24 14:39:54  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:54.248  track#4  person  zone=Zone A  dwell=18.1s
+2026-05-24 14:39:54  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:54.370  track#4  person  zone=Zone A  dwell=18.2s
+2026-05-24 14:39:54  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:54.499  track#4  person  zone=Zone A  dwell=18.3s
+2026-05-24 14:39:54  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:54.636  track#4  person  zone=Zone A  dwell=18.5s
+2026-05-24 14:39:54  INFO      utils.event_logger  [DWELL_WARN] 2026-05-24 14:39:54.779  track#4  person  zone=Zone A  dwell=18.6s
+2026-05-24 14:39:54  INFO      main  Quit requested by user.
+2026-05-24 14:39:55  INFO      main  === System shutdown ===
+2026-05-24 14:48:14  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 14:48:43  INFO      main  Camera opened: 0
+2026-05-24 14:48:43  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 14:48:44  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 14:48:44  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 14:48:46  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 14:48:46  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 14:48:46  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 14:48:46  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 14:49:09  INFO      core.zone_manager  Zone 'Zone A' locked with 5 points.
+2026-05-24 14:49:22  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:49:22.808  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:49:22  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_144922_824.jpg
+2026-05-24 14:49:22  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #2
+2026-05-24 14:49:36  INFO      utils.event_logger  [EXIT] 2026-05-24 14:49:36.172  track#2  unknown  zone=unknown  dwell=13.3s
+2026-05-24 14:49:36  INFO      main  Track #2 exited after 13.3s
+2026-05-24 14:49:38  INFO      main  Zone clear — intrusion state reset.
+2026-05-24 14:49:40  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:49:40.258  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:49:40  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_144940_274.jpg
+2026-05-24 14:49:40  INFO      alerts.alert_system  Alert triggered: Intrusion #2: person #2
+2026-05-24 14:49:45  INFO      utils.event_logger  [EXIT] 2026-05-24 14:49:45.794  track#2  unknown  zone=unknown  dwell=5.5s
+2026-05-24 14:49:45  INFO      main  Track #2 exited after 5.5s
+2026-05-24 14:49:46  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:49:46.011  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:49:46  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_144946_050.jpg
+2026-05-24 14:49:46  INFO      alerts.alert_system  Alert triggered: Intrusion #3: person #2
+2026-05-24 14:49:48  INFO      utils.event_logger  [EXIT] 2026-05-24 14:49:48.297  track#2  unknown  zone=unknown  dwell=2.3s
+2026-05-24 14:49:48  INFO      main  Track #2 exited after 2.3s
+2026-05-24 14:49:48  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:49:48.488  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:49:48  INFO      utils.event_logger  [EXIT] 2026-05-24 14:49:48.689  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:49:48  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:49:48  INFO      main  Quit requested by user.
+2026-05-24 14:49:49  INFO      main  === System shutdown ===
+2026-05-24 14:51:27  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 14:51:55  INFO      main  Camera opened: 0
+2026-05-24 14:51:55  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 14:51:56  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 14:51:56  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 14:51:58  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 14:51:58  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 14:51:58  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 14:51:58  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 14:52:09  INFO      core.zone_manager  Zone 'Zone A' locked with 5 points.
+2026-05-24 14:52:19  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:19.940  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:19  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_145219_955.jpg
+2026-05-24 14:52:19  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #2
+2026-05-24 14:52:28  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:28.199  track#2  unknown  zone=unknown  dwell=8.3s
+2026-05-24 14:52:28  INFO      main  Track #2 exited after 8.3s
+2026-05-24 14:52:28  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:28.390  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:28  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_145228_417.jpg
+2026-05-24 14:52:28  INFO      alerts.alert_system  Alert triggered: Intrusion #2: person #2
+2026-05-24 14:52:30  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:30.441  track#2  unknown  zone=unknown  dwell=2.1s
+2026-05-24 14:52:30  INFO      main  Track #2 exited after 2.1s
+2026-05-24 14:52:31  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:31.120  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:31  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:31.315  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:31  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:52:32  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:32.329  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:32  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:32.692  track#2  unknown  zone=unknown  dwell=0.4s
+2026-05-24 14:52:32  INFO      main  Track #2 exited after 0.4s
+2026-05-24 14:52:32  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:32.879  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:34  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:34.434  track#2  unknown  zone=unknown  dwell=1.6s
+2026-05-24 14:52:34  INFO      main  Track #2 exited after 1.6s
+2026-05-24 14:52:34  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:34.632  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:34  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_145234_659.jpg
+2026-05-24 14:52:34  INFO      alerts.alert_system  Alert triggered: Intrusion #6: person #2
+2026-05-24 14:52:35  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:35.018  track#2  unknown  zone=unknown  dwell=0.4s
+2026-05-24 14:52:35  INFO      main  Track #2 exited after 0.4s
+2026-05-24 14:52:35  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:35.399  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:35  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:35.576  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:35  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:52:35  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:35.777  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:35  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:35.967  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:35  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:52:36  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:36.170  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:36  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:36.360  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:36  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:52:36  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:36.533  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:36  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:36.769  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:36  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:52:37  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:36.991  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:37  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:37.415  track#2  unknown  zone=unknown  dwell=0.4s
+2026-05-24 14:52:37  INFO      main  Track #2 exited after 0.4s
+2026-05-24 14:52:37  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:37.766  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:37  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:37.936  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:37  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:52:38  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:38.128  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:38  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:38.362  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:38  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:52:39  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:39.530  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:40  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:40.036  track#2  unknown  zone=unknown  dwell=0.5s
+2026-05-24 14:52:40  INFO      main  Track #2 exited after 0.5s
+2026-05-24 14:52:40  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:40.385  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:40  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_145240_417.jpg
+2026-05-24 14:52:40  INFO      alerts.alert_system  Alert triggered: Intrusion #15: person #2
+2026-05-24 14:52:40  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:40.592  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:40  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:52:40  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:40.779  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:41  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:41.480  track#2  unknown  zone=unknown  dwell=0.7s
+2026-05-24 14:52:41  INFO      main  Track #2 exited after 0.7s
+2026-05-24 14:52:41  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:41.666  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:41  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:41.871  track#2  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:41  INFO      main  Track #2 exited after 0.2s
+2026-05-24 14:52:42  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:42.436  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:42  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:42.806  track#2  unknown  zone=unknown  dwell=0.4s
+2026-05-24 14:52:42  INFO      main  Track #2 exited after 0.4s
+2026-05-24 14:52:43  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:43.707  track#2  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:48  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:48.560  track#2  unknown  zone=unknown  dwell=4.8s
+2026-05-24 14:52:48  INFO      main  Track #2 exited after 4.8s
+2026-05-24 14:52:51  INFO      main  Zone clear — intrusion state reset.
+2026-05-24 14:52:54  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:54.286  track#7  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:54  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_145254_302.jpg
+2026-05-24 14:52:54  INFO      alerts.alert_system  Alert triggered: Intrusion #20: person #7
+2026-05-24 14:52:54  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:54.462  track#7  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:52:54  INFO      main  Track #7 exited after 0.2s
+2026-05-24 14:52:54  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:54.957  track#7  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:57  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:57.143  track#7  unknown  zone=unknown  dwell=2.2s
+2026-05-24 14:52:57  INFO      main  Track #7 exited after 2.2s
+2026-05-24 14:52:57  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:52:57.615  track#7  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:52:59  INFO      utils.event_logger  [EXIT] 2026-05-24 14:52:59.851  track#7  unknown  zone=unknown  dwell=2.2s
+2026-05-24 14:52:59  INFO      main  Track #7 exited after 2.2s
+2026-05-24 14:53:00  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:53:00.049  track#7  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:53:00  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_145300_064.jpg
+2026-05-24 14:53:00  INFO      alerts.alert_system  Alert triggered: Intrusion #23: person #7
+2026-05-24 14:53:00  INFO      utils.event_logger  [EXIT] 2026-05-24 14:53:00.570  track#7  unknown  zone=unknown  dwell=0.5s
+2026-05-24 14:53:00  INFO      main  Track #7 exited after 0.5s
+2026-05-24 14:53:02  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:53:02.589  track#8  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:53:02  INFO      utils.event_logger  [EXIT] 2026-05-24 14:53:02.773  track#8  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:53:02  INFO      main  Track #8 exited after 0.2s
+2026-05-24 14:53:02  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:53:02.973  track#8  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:53:03  INFO      utils.event_logger  [EXIT] 2026-05-24 14:53:03.188  track#8  unknown  zone=unknown  dwell=0.2s
+2026-05-24 14:53:03  INFO      main  Track #8 exited after 0.2s
+2026-05-24 14:53:03  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:53:03.586  track#8  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:53:04  INFO      utils.event_logger  [EXIT] 2026-05-24 14:53:04.057  track#8  unknown  zone=unknown  dwell=0.5s
+2026-05-24 14:53:04  INFO      main  Track #8 exited after 0.5s
+2026-05-24 14:53:04  INFO      utils.event_logger  [ENTRY] 2026-05-24 14:53:04.238  track#8  person  zone=Zone A  dwell=0.0s
+2026-05-24 14:53:04  INFO      utils.event_logger  [EXIT] 2026-05-24 14:53:04.562  track#8  unknown  zone=unknown  dwell=0.3s
+2026-05-24 14:53:04  INFO      main  Track #8 exited after 0.3s
+2026-05-24 14:53:04  INFO      main  Quit requested by user.
+2026-05-24 14:53:04  INFO      main  === System shutdown ===
+2026-05-24 15:01:03  INFO      main  === Intrusion Detection System starting ===
+2026-05-24 15:01:32  INFO      main  Camera opened: 0
+2026-05-24 15:01:32  INFO      core.detector  Loading YOLO model: C:\Users\Admin\intrusion_detection\intrusion_detection\yolov8n.pt (device=cpu)
+2026-05-24 15:01:33  INFO      core.detector  Watching 6 class(es): ['person', 'car', 'motorcycle', 'bicycle', 'bus', 'truck']
+2026-05-24 15:01:33  INFO      core.zone_manager  ZoneManager initialised with 2 zone slot(s)
+2026-05-24 15:01:34  INFO      alerts.alert_system  Audio initialised via pygame.
+2026-05-24 15:01:34  INFO      main  Ready. Draw your zone(s), then press ENTER to start detection.
+2026-05-24 15:01:34  INFO      utils.event_logger  CSV log: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_log.csv
+2026-05-24 15:01:34  INFO      utils.event_logger  SQLite DB: C:\Users\Admin\intrusion_detection\intrusion_detection\logs\intrusion_events.db
+2026-05-24 15:01:58  INFO      core.zone_manager  Zone 'Zone A' locked with 6 points.
+2026-05-24 15:02:08  INFO      utils.event_logger  ENTRY  track#1  person  zone=Zone A
+2026-05-24 15:02:08  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_150208_400.jpg
+2026-05-24 15:02:08  INFO      alerts.alert_system  Alert triggered: Intrusion #1: person #1 entered zone
+2026-05-24 15:02:08  INFO      utils.event_logger  EXIT   track#1  person  zone=Zone A  dwell=0.3s
+2026-05-24 15:02:08  INFO      utils.event_logger  ENTRY  track#1  person  zone=Zone A
+2026-05-24 15:02:19  INFO      utils.event_logger  EXIT   track#1  person  zone=Zone A  dwell=10.8s
+2026-05-24 15:02:22  INFO      main  Zone clear.
+2026-05-24 15:02:22  INFO      utils.event_logger  ENTRY  track#1  person  zone=Zone A
+2026-05-24 15:02:22  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_150222_840.jpg
+2026-05-24 15:02:22  INFO      alerts.alert_system  Alert triggered: Intrusion #3: person #1 entered zone
+2026-05-24 15:02:23  INFO      utils.event_logger  EXIT   track#1  person  zone=Zone A  dwell=1.1s
+2026-05-24 15:02:26  INFO      main  Zone clear.
+2026-05-24 15:02:30  INFO      utils.event_logger  ENTRY  track#4  person  zone=Zone A
+2026-05-24 15:02:30  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_150230_465.jpg
+2026-05-24 15:02:30  INFO      alerts.alert_system  Alert triggered: Intrusion #4: person #4 entered zone
+2026-05-24 15:02:37  INFO      utils.event_logger  EXIT   track#4  person  zone=Zone A  dwell=6.8s
+2026-05-24 15:02:40  INFO      main  Zone clear.
+2026-05-24 15:02:40  INFO      utils.event_logger  ENTRY  track#6  person  zone=Zone A
+2026-05-24 15:02:40  INFO      alerts.alert_system  Snapshot saved: intrusion_20260524_150240_518.jpg
+2026-05-24 15:02:40  INFO      alerts.alert_system  Alert triggered: Intrusion #5: person #6 entered zone
+2026-05-24 15:02:40  INFO      utils.event_logger  ENTRY  track#5  person  zone=Zone A
+2026-05-24 15:02:40  INFO      utils.event_logger  EXIT   track#6  person  zone=Zone A  dwell=0.6s
+2026-05-24 15:02:41  INFO      utils.event_logger  ENTRY  track#6  person  zone=Zone A
+2026-05-24 15:02:41  INFO      utils.event_logger  EXIT   track#5  person  zone=Zone A  dwell=0.4s
+2026-05-24 15:02:41  INFO      utils.event_logger  ENTRY  track#5  person  zone=Zone A
+2026-05-24 15:02:41  INFO      utils.event_logger  EXIT   track#6  person  zone=Zone A  dwell=0.4s
+2026-05-24 15:02:45  INFO      main  Quit.
+2026-05-24 15:02:45  INFO      utils.event_logger  EXIT   track#5  person  zone=Zone A  dwell=4.8s
+2026-05-24 15:02:46  INFO      main  === System shutdown ===

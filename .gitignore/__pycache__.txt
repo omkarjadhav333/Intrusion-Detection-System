@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+logs/
+events/
+*.db
+*.csv
+*.pt
+.env

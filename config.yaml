@@ -1,0 +1,68 @@
+# ─────────────────────────────────────────────
+#  Intrusion Detection System — Configuration
+# ─────────────────────────────────────────────
+
+model:
+  weights: "yolov8n.pt"       # yolov8n / yolov8s / yolov8m / yolov8l
+  confidence: 0.50            # minimum detection confidence (0.0–1.0)
+  iou_threshold: 0.45         # NMS IoU threshold
+  device: "cpu"               # "cpu" or "0" for first GPU
+
+camera:
+  source: 0                   # webcam index, or path to video file
+  width: 1280
+  height: 720
+  fps_limit: 30
+
+zones:
+  - name: "Zone A"
+    color: [0, 0, 255]        # BGR
+    alert_level: "HIGH"       # HIGH / MEDIUM / LOW
+  - name: "Zone B"
+    color: [0, 165, 255]
+    alert_level: "MEDIUM"
+
+detection:
+  intruder_classes:
+    - person
+    - car
+    - motorcycle
+    - bicycle
+    - bus
+    - truck
+  min_zone_points: 3          # minimum polygon vertices
+  dwell_warn_seconds: 10      # log warning if object stays this long
+
+alerts:
+  cooldown_seconds: 5         # minimum gap between audio alerts
+  no_intrusion_reset: 3       # seconds clear before resetting state
+  sound_enabled: true
+  sound_file: "assets/alert.mp3"
+  snapshot_on_detection: true
+  snapshot_dir: "events"
+
+notifications:
+  email_enabled: false
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  sender: ""
+  recipient: ""
+  # password stored in .env, not here
+
+  telegram_enabled: false
+  telegram_token: ""          # store in .env instead
+  telegram_chat_id: ""
+
+logging:
+  level: "INFO"               # DEBUG / INFO / WARNING / ERROR
+  log_dir: "logs"
+  csv_enabled: true
+  db_enabled: true            # SQLite alongside CSV
+
+display:
+  show_fps: true
+  show_track_id: true
+  show_dwell_time: true
+  show_confidence: true
+  hud_opacity: 0.6
+  zone_fill_alpha: 0.15

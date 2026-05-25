@@ -1,0 +1,11 @@
+Project Commands 
+
+# To Run Project In PowerShell
+
+#1  cd intrusion_detection
+
+#2  python main.py
+
+For Its Analysis
+
+#3 python analytics.py
